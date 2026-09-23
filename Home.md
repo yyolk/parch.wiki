@@ -1,6 +1,6 @@
-# parch wiki
-
 ![parch](images/parch-mark.png)
+
+# parch wiki
 
 Device chrome and clearance references for parchment layouts.
 
