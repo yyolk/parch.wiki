@@ -1,8 +1,6 @@
 # parch wiki
 
-<p align="center">
-  <img src="images/parch-mark.png" alt="parch" width="120" />
-</p>
+![parch](images/parch-mark.png)
 
 Device chrome and clearance references for parchment layouts.
 
